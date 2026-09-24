@@ -1,13 +1,43 @@
-React + TypeScript + Vite
+# Todo List
 
-This template provides a minimal setup to get React working in Vite.
+A task management application built with 
+**React, TypeScript, Redux Toolkit, RTK Query and MUI**.
 
- Getting Started
+## Features
 
- 1. Install dependencies:  ```bash. pnpm i```
+* Create, edit and delete todolists
+* Create, edit and delete tasks
+* Filter tasks by status
+* Pagination
+* Drag and drop
+* Authentication
 
- 2. Start app: ```bash pnpm dev```
+## Tech Stack
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+* React
+* TypeScript
+* Redux Toolkit
+* RTK Query
+* React Router
+* MUI
+* React Hook Form
+* Zod
+* DnD Kit
+* Axios
+* Vite
 
-Happy hacking 🚀
+## Getting Started
+
+### Install dependencies
+
+```bash
+pnpm install
+```
+
+### Start the development server
+
+```bash
+pnpm dev
+```
+
+Open http://localhost:3000 in your browser.
